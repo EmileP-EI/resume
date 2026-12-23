@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Emile Pommier",
+    "label": "Technical Product Manager at Lydia Solutions",
+    "summary": "Technical Product Manager with 8+ years of experience building and scaling complex digital products across fintech, media and connected hardware. Strong expertise in payments, API/platform products and cross-functional delivery, bridging business, customer and engineering teams.",
+    "phone": "+33 6 74 59 92 76",
+    "email": "emile.pommier@proton.me",
+    "location": {
+      "city": "Paris, Lyon, Tours",
+      "region": "France"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "emilepommier",
+        "url": "https://www.linkedin.com/in/emilepommier/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Lydia Solutions",
+      "position": "Technical Product Manager",
+      "description": "Product Manager and Product Owner for Card Acquiring",
+      "website": "https://www.lydia.me/",
+      "location": "Paris, France",
+      "startDate": "2023-09",
+      "summary": "Owned card acquiring products across Lydia's core payment flows including account top-up, P2P payments, online payment forms, and merchant-initiated transactions (MIT).",
+      "highlights": [
+        "Wrote feature PRD and high-level technical definitions for a team of 4 backend developers, 3 mobile and frontend developers",
+        "Built dashboards to monitor payment performance and maintain authorization rates above 90%",
+        "Tracked and optimized acquiring costs to maintain visibility and control over payment margins",
+        "Managed strategic relationships with key PSP partners.",
+        "Led the deployment of SoftPOS / Tap to Pay for professional customers, including PayFac onboarding with major card schemes",
+        "Managed PSP procurement through the RFP process",
+        "Led the migration from Lydia's legacy PSP to a modern platform, covering 1M transactions and €40M monthly TPV",
+        "Launched XPay, now representing 60% of global transactions",
+        "Drove the migration to Account Funding Transaction (AFT) transaction type, now representing 90% of transactions",
+        "Coordinated cross-team projects related to service rearchitecting and migration, working with Backend teams, Infra, DevOps and SecOps",
+        "Conducted user interviews to understand payment habits and inform product decisions",
+        "Maintained the acquiring backlog and bug prioritization"
+      ]
+    },
+    {
+      "name": "Lumen Technologies",
+      "position": "Product Manager - Customer Success Manager",
+      "description": "Product Management, Customer Success and Operational management.",
+      "website": "https://lumen.com/",
+      "location": "Paris, France",
+      "startDate": "2022-01",
+      "endDate": "2023-09",
+      "summary": "Responsible for the CDN Load Balancer product and the customer relations related to the presentation and integration of our products.",
+      "highlights": [
+        "Product Roadmap & Vision",
+        "Maintained strong customer and partner relationships",
+        "Presented products at trade shows and to new prospects",
+        "Managed customer relationships from onboarding through POC to production deployment",
+        "Handled customer support and day-to-day operations",
+        "Supported Sales and Pre-sales teams in responding to public offers"
+      ]
+    },
+    {
+      "name": "Streamroot",
+      "position": "Technical Product Manager - Product Owner",
+      "description": "Product Manager for Compatibility and Product Owner for CDN Load Balancer",
+      "website": "https://streamroot.io/",
+      "location": "Paris, France",
+      "startDate": "2018-01",
+      "endDate": "2022-01",
+      "summary": "Responsible for the CDN Load Balancer product and the compatibility of our SDK across all product lines (Mesh Delivery, eCDN, Load Balancer). Product Owner of the Client team (Web plugins, Android and iOS SDKs, Windows/Xbox SDK), developing 3 different products in Scrum and Kanban.",
+      "highlights": [
+        "Product Roadmap & Vision",
+        "Feature PRD writing and high-level technical definitions",
+        "Market and competitors research",
+        "Created public documentation and materials for marketing and sales teams",
+        "Created materials for internal knowledge sharing",
+        "Delivered product and technical training (video streaming and player ecosystem) to newcomers",
+        "Backlog grooming, weekly planning and daily follow-up",
+        "Scrum events (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective)",
+        "Functional validation of features, release management, bug qualification, prioritization and follow-up"
+      ]
+    },
+    {
+      "name": "Netatmo",
+      "position": "Product Manager",
+      "description": "Product Manager assistant for a new solution in partnership with Legrand.",
+      "website": "https://www.netatmo.com/",
+      "location": "Boulogne-Billancourt, France",
+      "startDate": "2016-07",
+      "endDate": "2017-06",
+      "summary": "Helped manage the development of a solution composed of new in-wall smart switches and power outlets, enabling remote control of lights, rolling shutters, and home appliances via smartphone or voice control.",
+      "highlights": [
+        "Collaborated with hardware development teams (mechanics & electronics), embedded software, backend, and frontend teams",
+        "Contributed to iOS & Android app development and design",
+        "Supported the supply chain & industrialization team"
+      ]
+    },
+    {
+      "name": "Cartier",
+      "position": "R&D Engineer - Test Manager",
+      "website": "https://www.cartier.com/",
+      "location": "Switzerland",
+      "startDate": "2014-08",
+      "endDate": "2015-07",
+      "summary": "Improving tooling for watch part stamping.",
+      "highlights": [
+        "Extended stamping tool lifespan up to 3× by optimizing heat treatments, materials, and coatings, reducing machining costs",
+        "Researched new technologies for cleaning, annealing, and lubrication of stamped components"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Toulouse Business School",
+      "area": "Management of Technological Innovation",
+      "studyType": "Advanced Master",
+      "startDate": "2015-09",
+      "endDate": "2016-07"
+    },
+    {
+      "institution": "ECAM Lyon",
+      "area": "Ingénieur Arts et Métiers",
+      "studyType": "Master's degree",
+      "startDate": "2009-09",
+      "endDate": "2015-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Product",
+      "level": "Master",
+      "keywords": [
+        "Product Strategy & Roadmapping",
+        "Product Discovery",
+        "PRDs & Technical Specifications",
+        "Backlog Management",
+        "KPI & Data Analysis",
+        "User Research",
+        "Stakeholder Management"
+      ]
+    },
+    {
+      "name": "Technical",
+      "level": "Master",
+      "keywords": [
+        "APIs & Platform Products",
+        "Payments",
+        "SQL",
+        "Docker",
+        "JavaScript / HTML / CSS",
+        "Git / GitHub",
+        "Notion",
+        "Jira / Confluence",
+        "Figma",
+        "SolidWorks (CAD)"
+      ]
+    },
+    {
+      "name": "Methods",
+      "level": "Master",
+      "keywords": [
+        "Scrum",
+        "Kanban"
+      ]
+    },
+    {
+      "name": "AI & Productivity",
+      "level": "Master",
+      "keywords": [
+        "Generative AI",
+        "Notion AI",
+        "AI Agents",
+        "Vibe coding"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Full professional"
+    },
+    {
+      "language": "French",
+      "fluency": "Native"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Personal Finance & Investment"
+    },
+    {
+      "name": "Self Hosting"
+    },
+    {
+      "name": "Smart Home"
+    },
+    {
+      "name": "Watchmaking"
+    },
+    {
+      "name": "Blacksmithing"
+    }
+  ],
+  "references": []
+}
